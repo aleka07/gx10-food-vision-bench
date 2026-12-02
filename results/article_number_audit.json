@@ -1,17 +1,17 @@
 {
   "files_checked": [
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/article/article_text.py",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/bench_raw.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/stand_info.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/convnext_tiny_s42.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/convnext_tiny_s43.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/convnext_tiny_s44.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/resnet50_s42.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/resnet50_s43.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/resnet50_s44.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/vit_b_16_s42.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/vit_b_16_s43.json",
-    "/home/alikhan/work/papers/atu-2026-food-vision-bench/results/probe_seeds/vit_b_16_s44.json"
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/article/article_text.py",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/bench_raw.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/stand_info.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/convnext_tiny_s42.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/convnext_tiny_s43.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/convnext_tiny_s44.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/resnet50_s42.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/resnet50_s43.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/resnet50_s44.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/vit_b_16_s42.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/vit_b_16_s43.json",
+    "/Users/aleka/.t3/userdata/providers/antigravity/bf9f830be5f9ea338e037564b413ded831694306b94b6447900c3999f5336c0a/antigravity-acp/brain/a974f722-9167-4a38-9608-e23f2f29ba57/scratch/gh-cleanup/aleka07__gx10-food-vision-bench/results/probe_seeds/vit_b_16_s44.json"
   ],
   "checks": [
     {

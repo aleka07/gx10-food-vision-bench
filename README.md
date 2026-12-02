@@ -23,7 +23,7 @@
 
 | Параметр | Значение |
 |---|---|
-| Хост | gx10-7897, Linux-6.17.0-1026-nvidia-aarch64-with-glibc2.39, ядро 6.17.0-1026-nvidia |
+| Хост | arm64-gb10-host, Linux-6.17.0-1026-nvidia-aarch64-with-glibc2.39, ядро 6.17.0-1026-nvidia |
 | Процессор | 20 ядер ARM (10× Cortex-X925 + 10× Cortex-A725) |
 | Ускоритель | NVIDIA GB10, вычислительная способность 12.1, 121.6 ГБ унифицированной памяти |
 | Стек | CUDA 13.0, PyTorch 2.14.0+cu130, torchvision 0.29.0+cu130, Python 3.12.3 |

@@ -1,5 +1,5 @@
 {
-  "hostname": "gx10-7897",
+  "hostname": "arm64-gb10-host",
   "machine": "aarch64",
   "processor": "aarch64",
   "python": "3.12.3",

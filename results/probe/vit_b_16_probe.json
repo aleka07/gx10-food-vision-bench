@@ -1,5 +1,5 @@
 {
-  "feature_file": "/home/gx10-11/paper-gx10-vision/results/features_vit_b_16.npz",
+  "feature_file": "/home/arm64-gb10-host/paper-gx10-vision/results/features_vit_b_16.npz",
   "seed": 42,
   "points": [
     {
